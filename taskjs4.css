@@ -1,12 +1,16 @@
 input{
     width: 300px;
-    border-radius: 6px;
+    border-radius: 9px;
     height:22px;
+    border-style:solid;
+    padding: 8px;
 }
 select{
     width: 300px;
-    border-radius: 6px;
+    border-radius: 9px;
     height:32px;
+    border-style:solid;
+    padding: 5px;
 }
 
 .pen{
@@ -20,8 +24,8 @@ button{
     color:white ;
     background-color: deeppink;
     border-color:rgb(255, 196, 240);
-    border-radius:6px;
-    padding: 10px;
+    border-radius:10px;
+    padding: 16px;
 }
 #one_one{
 color: red;

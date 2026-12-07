@@ -1,0 +1,42 @@
+
+.container{
+    display: flex;
+width: 500PX;
+background-color:orange;
+}
+.one{
+    width: 400px;
+height: 100px;
+}
+.one1{
+    background-color: yellow;
+   flex-shrink:5;
+}
+.one2{
+    background-color: blue;
+   flex-shrink:9;
+}
+.one3{
+    background-color: red;
+flex-shrink:1;
+}
+
+
+
+.container1{
+display: flex;
+width: 700PX;
+background-color:maroon;
+}
+.box1{
+    background-color: gold;
+    flex-grow: 1;
+}
+.box2{
+    background-color: rgb(38, 0, 255);
+    flex-grow:2;
+}
+.box3{
+    background-color: rgb(255, 0, 255);
+    flex-grow:4;
+}

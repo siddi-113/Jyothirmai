@@ -1,0 +1,20 @@
+
+h1,p,button {
+  background-color: rgb(17, 131, 146);  
+}
+input[type="button"]{
+  background-color: yellow;
+  color: black;
+}
+.one{
+  background-color: blue;
+  padding:80px;
+  margin: 20px;
+}.container{
+  display: flex;
+  flex-direction:row-reverse;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+ 
+}

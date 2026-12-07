@@ -1,0 +1,34 @@
+a{
+    text-decoration: none;
+    color: black;
+
+}
+.head{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+.img{
+    display: flex;
+    gap:190px ;
+}
+img{
+    width:170px;
+    height:190px;
+    border-style: solid;
+}
+.images{
+    display: flex;
+    flex-direction: row;
+    gap: 190px;
+}
+.products{
+    border-style: solid;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+}
+pre{
+    color:crimson;
+}

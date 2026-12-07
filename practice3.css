@@ -1,6 +1,6 @@
 #one {
 background-color:hotpink;
-display-flex:row;
+display:flex;
 flex-direction:row;
 justify-content:center;
 text-align:center;
@@ -15,7 +15,7 @@ flex-direction:row;
 justify-content:center;
 padding:20px;
 margin:20px;
-order:3;
+order:1;
 }
 .Three {
 background-color:brown;
@@ -24,11 +24,11 @@ flex-direction:row;
 justify-content:center;
 padding:23px;
 margin:23px;
-oder:1
+order:3
 }
 .Four {
 background-color:red;
-display-flex:row;
+display:flex;
 flex-direction:row;
 justify-content:center;
 padding:25px;
@@ -37,7 +37,7 @@ order:5
 }
 #Five {
 background-color:skyblue;
-display-flex:row;
+display:flex;
 flex-direction:row;
 justify-content:center;
 padding:30px;
@@ -46,7 +46,7 @@ order:4;
 }
 .Six {
 background-color:orange;
-display:flex
+display:flex;
 flex-direction:row;
 justify-content:center;
 padding:35px;

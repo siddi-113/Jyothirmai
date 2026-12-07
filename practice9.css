@@ -1,11 +1,38 @@
 .box{
     width:100px;
     height:90px ;
-    overflow:scroll;
+    overflow:auto;
 }
 .pen{
-visibility: hidden;
+visibility:visible;
 }
 .bag{
-    display: none;
+    display:none;
+}
+button:hover{
+    background-color:rgba(0, 0, 255, 0.651);
+    color: white;
+    border-radius: 20px;
+}
+.btn{
+  background-color: hotpink; 
+}
+button:active{
+    background-color: lime;
+}
+input:focus{
+    background-color: yellow;
+    border-radius: 20px;
+}
+input:checked{
+    accent-color: mediumorchid;
+}
+li:first-child{
+    background-color: red;
+}
+li:last-child{
+    background-color: crimson;
+}
+li:nth-child(3){
+    background-color: darkslateblue;
 }

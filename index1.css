@@ -1,0 +1,26 @@
+#img{
+    background-image: url(image17.png);
+    height:fit-content;
+    width:max-content ;
+}
+button:hover{
+    background-color: blue;
+}
+#ab{
+    color: khaki;
+    background-color: royalblue;
+}
+h1{
+    background-color: deeppink;
+    margin: 20px;
+    padding: 30px;
+background-image:linear-gradient(red,black,yellow);
+
+
+}
+h2{
+    background-image: radial-gradient(pink,blue,orange);
+}
+.an{
+    background-color: red;
+}

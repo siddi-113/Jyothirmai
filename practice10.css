@@ -13,6 +13,16 @@
     bottom:80px ;
     width:60px;
     left:15px;
-    right: 10px;
+   
     
+}
+body{
+    background-color: rgb(189, 104, 238);
+height: 700px;
+
+}
+.on{
+    position: relative;
+    top: 320px;
+    left: 280px;
 }
