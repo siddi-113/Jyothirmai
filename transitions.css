@@ -1,0 +1,86 @@
+.box{
+     width: 150px;
+    height: 100px;
+    background-color: blue;
+    transition: background-color 1s;
+  }
+
+  .box:hover {
+    background-color: red;
+   
+}
+.box1{
+    width: 100px;
+    height: 100px;
+    background-color: blue; 
+    transition-property: width ;
+    transition-duration: 3s;
+}
+.box1:hover{
+    width: 300px;
+    background-color: red;
+}
+.box2{
+    background-color: blue;
+      width: 100px;
+    height: 100px;
+  transition-property: backgorund-color width 8s;
+  transition-delay: 5s;
+}
+.box2:hover{
+background-color: red;
+width: 600px;
+}
+.box3{
+width: 100px;
+height: 100px;
+background-color: rgb(118, 118, 185);
+padding-top: 30px;
+transition: transform 4s ease;
+}
+.box3:hover{
+  transform: translateX(400px);
+}
+.box4{
+width: 100px;
+height: 100px;
+background-color: rgb(110, 110, 201);
+padding-top: 30px;
+transition: transform 4s linear;
+}
+.box4:hover{
+   transform: translateX(400px);  
+   
+}
+.box5{
+width: 100px;
+height: 100px;
+background-color: rgb(88, 88, 226);
+padding-top: 30px;
+transition: transform 4s ease-in;
+}
+.box5:hover{
+   transform: translateX(400px); 
+}
+.box6{
+width: 100px;
+height: 100px;
+background-color: rgb(34, 34, 92);
+padding-top: 30px;
+transition: transform 4s ease-out;
+}
+.box6:hover{
+   transform: translateX(400px); 
+}
+.box7{
+width: 100px;
+height: 100px;
+background-color: rgb(43, 43, 70);
+padding-top: 30px;
+transition: transform 4s ease-in-out;
+}
+.box7:hover{
+   transform: skew(360deg); 
+}
+
+

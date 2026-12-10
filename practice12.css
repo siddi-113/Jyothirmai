@@ -68,7 +68,15 @@ width:100px;
     display: flex;
     align-items: center;
     justify-content: center;
-    opacity:20%;  
+    opacity:0.3;  
+}
+img{
+    width: 120px;
+    height: 300px;
+    opacity: 0.5;
+}
+img:hover{
+    opacity:1;
 }
 .two{
     display: flex;
@@ -79,9 +87,16 @@ width:100px;
      border-top-right-radius:20px;
      border-top-left-radius:20px ;
      border-bottom-right-radius:20px ;
-    box-shadow:20px 15px 20px rgb(0, 183, 255);
+    box-shadow:19px 15px 20px 10px rgb(0, 183, 255);
 
 }
+
 .bike{
-    text-shadow:20px 15px 5px  red;
+    text-shadow:4px 4px 2px  rgb(79, 212, 112);
+}
+#box{
+    width: 150px;
+    padding: 25px;
+    background-color: orange;
+    transform:scale(2);
 }

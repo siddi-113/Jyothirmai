@@ -13,6 +13,7 @@ display: flex;
 }
 .card2{
 flex-shrink:4;
+
 }
 
 .container{
@@ -31,6 +32,7 @@ flex-shrink:4;
 .box1{
     background-color: yellow;
  flex-shrink: 2;
+ 
 }
 .box2{
     background-color:green;
@@ -61,3 +63,23 @@ flex-shrink:9;
     width: 80%;
 }
 
+.order{
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    background-color: bisque;
+}
+.box1{
+    background-color: red;
+    padding: 30px;
+}
+.box2{
+    background-color: blue;
+    padding: 30px;
+   
+}
+.box3{
+    background-color: brown;
+    padding: 30px;
+     order:0;
+}
