@@ -25,3 +25,40 @@ width:98%;
     height: 400px;
     margin: 10px;
 }
+@media (max-width: 768px) {
+    img {
+        width: 96%;
+        height: 300px;
+    }
+
+    .dot {
+        font-size: 28px;
+    }
+
+    .pen {
+        padding: 12px;
+    }
+    body{
+        background-color: lightblue;
+        
+    }
+}
+@media (max-width: 480px) {
+    img {
+        width: 94%;
+        height: 200px;
+    }
+
+    .dot {
+        font-size: 23px;
+    }
+
+    .pen {
+        padding: 10px 15px;
+        font-size: 13px;
+    }
+    body{
+        background-color: lightcoral;
+        font-style: italic;
+    }
+}

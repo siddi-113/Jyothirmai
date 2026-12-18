@@ -67,7 +67,7 @@ width:100px;
     background-size: cover;
     display: flex;
     align-items: center;
-    justify-content: center;
+justify-content: center;
     opacity:0.3;  
 }
 img{

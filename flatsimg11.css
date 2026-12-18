@@ -49,3 +49,28 @@ height:620px
 .six{
   display: block;
 }
+@media(max-width:768px){
+  img{
+    width: 96%;
+    height: 200px;
+  }
+ .pen{
+  background-color: seashell;
+ }
+ .dot{
+  color: rgb(196, 92, 92);
+ }
+
+}
+@media(max-width:480px){
+  img{
+    width: 96%;
+    height: 200px;
+  }
+ .pen{
+  background-color: rgb(235, 183, 147);
+ }
+ .dot{
+  color: rgb(196, 92, 92);
+ }
+}

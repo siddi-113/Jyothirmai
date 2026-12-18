@@ -1,0 +1,49 @@
+
+body{
+    background-color: gray;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+}
+
+
+
+
+.card{
+    width: 250px;
+    
+    position: relative;
+    transition: transform 2s;
+    transform-style: preserve-3d;
+}
+.card:hover{
+    transform: rotateY(180deg);
+}
+.front,.back{
+    background-color: aqua;color: black;
+    
+   
+    border-radius: 20px;
+    position: absolute;
+    backface-visibility: hidden;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.front{
+    background-color: blueviolet;
+}
+.back{
+    background-color: blue;
+    transform: rotateY(180deg);
+}
+
+
+.card:hover .front{
+    transform: rotateY(180deg);
+}
+.card:hover .back{
+    transform: rotateY(360deg);
+}

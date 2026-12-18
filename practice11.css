@@ -2,13 +2,16 @@
     background-color: rgb(127, 246, 255);
     display: grid;
     grid-template-columns:1fr 1fr 1fr;
-     grid-template-areas:"header header header" "mid-sec mid-sec mid-sec" "footer footer footer" ;
+     grid-template-areas:  "header header header"  "mid-sec mid-sec mid-sec" "footer footer footer" ;
     height:250px;
     gap: 30px;
+    
+    
+}
+.two{
+    background-color: red;
+    display: grid;
 
-    
-    
-    
 }
 .bag3{
     background-color: blueviolet;

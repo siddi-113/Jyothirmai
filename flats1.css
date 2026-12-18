@@ -13,6 +13,7 @@ border-top-left-radius:8px;
 }
 .box{
     display: block;
+   
 }
 .two{
     display: grid;
@@ -29,6 +30,7 @@ border-top-left-radius:8px;
 }
 .bag{
     display: block;
+  
 }
 .three{
     display: grid;
@@ -79,4 +81,44 @@ img{
     border-bottom-right-radius:10px ;
     margin:8px;
     padding:3px;
+}
+
+@media(max-width: 768px){
+    img{
+          width: 96%;
+        height: 300px;
+    }
+    body{
+        background-color: lightgreen;
+        font-style: arial;
+    }
+    .box,.bag,.ball{
+        font-size: 20px;
+    }
+    .one,.two,.three{
+        width:500px;
+    }
+    .main{
+        background-color: rgb(231, 192, 192);
+        width: 600px;
+    }
+}
+@media(max-width:480px){
+    img{
+         width: 96%;
+        height: 300px;  
+    }
+    body{
+        background-color: lightgoldenrodyellow;
+    }
+    .box,.bag,.ball{
+        font-size: 20px;
+    }
+    .one,.two,.three{
+        width:350px;
+        background-color: darksalmon;
+    }
+    .main{
+        width:500px;
+    }
 }

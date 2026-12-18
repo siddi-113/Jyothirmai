@@ -1,0 +1,50 @@
+body{
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: lightblue;
+}
+img{
+    width: 100px;
+    height: 100px;
+    border-radius: 20px;
+}
+.card{
+    width: 250px;
+    height: 300px;
+    position: relative;
+    transform-style: preserve-3d;
+    transition: transform 0.6s;
+   
+}
+.card:hover{
+    transform: rotateY(180deg);
+}
+.front,.back{
+  width: 250px;
+    height: 300px;
+    position: absolute;
+    backface-visibility: hidden;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border-radius: 15px;
+}
+.front{
+    background-color: steelblue;
+    color: white;
+}
+.back{
+    background-color: orange;
+    color: white;
+    transform: rotateY(180deg);
+}
+.card:hover .front{
+    transform: rotateY(180deg);
+}
+.card:hover .back{
+    transform: rotateY(360deg);
+}
