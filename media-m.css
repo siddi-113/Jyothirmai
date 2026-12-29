@@ -1,9 +1,10 @@
 nav{
     display: flex;
-    flex-direction: row;
+    flex-direction:column;
     background-color: navy;
     padding: 10px;
     justify-content: space-between;
+    gap: 20px;
 }
 a{
     text-decoration: none;
@@ -25,7 +26,7 @@ a{
  flex-direction: row;
  justify-content: center;
  flex-wrap: wrap;
- gap: 30px;
+  gap: 30px;
  margin-top: 60px;
  text-align: center;
 }
@@ -75,6 +76,10 @@ margin-right: 40px;
     label{
         width: fit-content;
     }
+    nav{
+        display: grid;
+        grid-template-columns: repeat(4,1fr);
+    }
 }
 
 /*desktop screen */
@@ -93,5 +98,9 @@ margin-right: 40px;
 
     .card {
         width: 250px;
+    }
+     nav{
+        display: grid;
+        grid-template-columns: repeat(4,1fr);
     }
 }

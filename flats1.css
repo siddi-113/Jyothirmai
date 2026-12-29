@@ -53,12 +53,8 @@ border-top-left-radius:8px;
     padding:10px;
     color: white;
     border: solid;
-    border-top-left-radius:6px ;
-    border-top-right-radius:6px ;
-    border-bottom-left-radius: 6px;
-    border-bottom-right-radius:6px ;
-    margin-left: 15px;
-
+border-radius: 6px;
+margin-left:20px ;
 }
 button:hover{
     color: orange;
@@ -68,12 +64,16 @@ button:hover{
 .cell{
     color:goldenrod ;
     margin-left:13px;
+    text-align: center;
+   
 }
 .main{
     background-color: black;
     width:50%;
-    height:800px;
+     height:800px;
+
 }
+
 img{
     border-top-left-radius: 10px;
     border-top-right-radius: 10px;
@@ -91,6 +91,7 @@ img{
     body{
         background-color: lightgreen;
         font-style: arial;
+        overflow-x: hidden;
     }
     .box,.bag,.ball{
         font-size: 20px;
@@ -110,12 +111,13 @@ img{
     }
     body{
         background-color: lightgoldenrodyellow;
+        overflow-x: hidden;
     }
     .box,.bag,.ball{
         font-size: 20px;
     }
     .one,.two,.three{
-        width:350px;
+     
         background-color: darksalmon;
        
     }
